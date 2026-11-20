@@ -2,6 +2,7 @@
 
 Referral landing page for Portea Medical's patient referral program. A referred person lands on `refer.portea.com/<PatientID>` and either requests a call back or calls 080 6806 5286; the referrer gets a ₹300 Amazon gift voucher after the first visit.
 
+* **Claude Code:** read `CLAUDE.md` first
 * **Start here:** `ENGINEERING.md` (what is built, what engineering needs to do next)
 * Product spec: `docs/SPEC.md`
 * Approved design: `docs/reference/`
