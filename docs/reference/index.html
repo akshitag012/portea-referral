@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You have received the gift of care | Portea</title>
+<meta name="description" content="Someone who trusts Portea with their own family recommended us to you. Request a call back or call 080 6806 5286.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Portea">
+<meta property="og:title" content="You have received the gift of care">
+<meta property="og:description" content="Nurses, trained attendants, physiotherapy and medical equipment at home. Request a call back from Portea.">
+<meta property="og:image" content="https://refer.portea.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Poppins:wght@400;500;700&display=swap">
+<style>
+/* Layout: portea.com patterns (kicker + serif headline, ink stat band, icon-chip cards, numbered steps) on an ivory referral hero with the form beside the proof */
+:root {
+  --teal: #00979E;
+  --teal-dark: #007A80;
+  --teal-deep: #00767C;
+  --teal-tint: #E8F5F6;
+  --teal-pale: #8FE0E3;
+  --ink: #0D2222;
+  --ink-2: #114143;
+  --muted: #5A6868;
+  --ivory: #FAF7F1;
+  --sand: #F8F3E9;
+  --mist: #EEF4F4;
+  --white: #FFFFFF;
+  --line: #D5E3E3;
+  --amber: #E08A0B;
+  --error: #C2410C;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 16px;
+  --shadow: 0 2px 20px rgba(13,34,34,0.05);
+  --shadow-lift: 0 14px 34px rgba(0,151,158,0.12);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.quick { margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.quick .btn { padding: 0 12px; font-size: 14px; }
+@media (min-width: 960px) { .quick { display: none; } }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; background: var(--ivory); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--white); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; margin: 0; text-wrap: balance; color: var(--ink); }
+p { margin: 0; }
+a { color: var(--teal-dark); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(0,151,158,0.35); outline-offset: 2px; }
+.wrap { max-width: 1160px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.kicker { font-size: 13px; font-weight: 500; letter-spacing: 0.04em; color: var(--teal-dark); margin-bottom: 10px; }
+.section { padding-block: 64px; }
+.section h2 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.2; margin-bottom: 28px; }
+
+/* Header */
+.site-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--white); border-bottom: 1px solid #E9ECEF; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.logo { display: block; line-height: 0; }
+.logo img { height: 40px; width: auto; display: block; }
+@media (min-width: 640px) { .logo img { height: 46px; } }
+.header-call { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); text-decoration: none; }
+.header-call svg { width: 18px; height: 18px; color: var(--teal); flex: none; }
+.header-call strong { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.header-call .tag { display: none; }
+@media (min-width: 640px) { .header-call .tag { display: inline; } }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; font-family: var(--font-body); font-size: 15px; font-weight: 700; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: box-shadow 0.2s, transform 0.2s; }
+.btn-primary { background: linear-gradient(135deg, var(--teal), var(--teal-deep)); color: var(--white); }
+.btn-primary:hover { box-shadow: var(--shadow-lift); transform: translateY(-1px); }
+.btn-ghost { background: var(--white); color: var(--teal-dark); border-color: var(--teal); }
+.btn-ghost:hover { background: var(--teal-tint); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+/* Hero */
+.hero { padding-block: 40px 56px; }
+.hero-grid { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 960px) { .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 56px; } .hero { padding-block: 64px 80px; } }
+.hero h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; letter-spacing: -0.01em; }
+.hero .lede { margin-top: 16px; font-size: 17px; color: var(--muted); max-width: 34em; }
+.services-line { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--teal-tint); color: var(--teal-dark); font-size: 13px; font-weight: 500; }
+
+/* Testimonials */
+.quotes { margin-top: 28px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 82%); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+@media (min-width: 720px) { .quotes { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; } }
+.quote { scroll-snap-align: start; background: var(--white); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.stars { color: var(--amber); letter-spacing: 2px; font-size: 15px; }
+.quote blockquote { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 17px; line-height: 1.45; color: var(--ink); }
+.quote .who { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); margin-top: auto; }
+.avatar { width: 34px; height: 34px; flex: none; border-radius: 999px; background: var(--teal); color: var(--white); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.placeholder { background: repeating-linear-gradient(135deg, transparent 0 8px, rgba(0,151,158,0.05) 8px 16px); }
+
+.proof { margin-top: 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 8px; text-align: center; }
+.proof b { display: block; font-family: var(--font-display); font-weight: 600; font-size: clamp(20px, 2.6vw, 26px); color: var(--teal-dark); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.proof span { font-size: 12px; color: var(--muted); }
+
+/* Form card */
+.form-card { background: var(--white); border-radius: 20px; padding: 24px; box-shadow: 0 2px 30px rgba(13,34,34,0.08); border-top: 4px solid var(--teal); }
+@media (min-width: 960px) { .form-card { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 96px); padding: 28px; } }
+.form-card h2 { font-size: 24px; line-height: 1.25; }
+.form-card .sub { font-size: 14px; color: var(--muted); margin-top: 6px; }
+form { margin-top: 20px; display: grid; gap: 14px; }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field label { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.02em; }
+.field input, .field select { width: 100%; height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); font-family: var(--font-body); font-size: 15px; color: var(--ink); }
+.field input:focus, .field select:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px rgba(0,151,158,0.15); }
+.field.invalid input { border-color: var(--error); }
+.field .err { font-size: 12px; color: var(--error); }
+.row-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.phone-wrap { display: flex; }
+.phone-wrap span { display: flex; align-items: center; padding: 0 12px; border: 1px solid var(--line); border-right: none; border-radius: 10px 0 0 10px; background: var(--mist); font-size: 15px; color: var(--muted); }
+.phone-wrap input { border-radius: 0 10px 10px 0; }
+form .btn-primary { width: 100%; margin-top: 4px; }
+.consent { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.or { margin-top: 18px; display: grid; gap: 10px; }
+.or p { font-size: 13px; color: var(--muted); text-align: center; }
+.or .btn { width: 100%; }
+.number { text-align: center; font-size: 13px; color: var(--muted); }
+.number strong { color: var(--ink); user-select: all; }
+.success { text-align: center; padding-block: 24px 8px; display: grid; gap: 10px; justify-items: center; }
+.success .tick { width: 56px; height: 56px; border-radius: 16px; background: var(--teal-tint); display: flex; align-items: center; justify-content: center; }
+.success h3 { font-size: 22px; }
+.success p { font-size: 14px; color: var(--muted); max-width: 26em; }
+
+/* Stat band */
+.band { background: linear-gradient(120deg, var(--ink), var(--ink-2)); color: var(--white); }
+.band .wrap { padding-block: 44px; display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; }
+.band b { display: block; font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 4.5vw, 48px); color: var(--teal-pale); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.band span { font-size: 13px; color: rgba(255,255,255,0.85); }
+
+/* Cards */
+.grid-4 { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.grid-3 { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card { background: var(--white); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card h3 { font-size: 19px; line-height: 1.3; }
+.card p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+.icon-chip { width: 46px; height: 46px; border-radius: 12px; background: var(--teal-tint); display: flex; align-items: center; justify-content: center; flex: none; }
+.icon-chip svg { width: 24px; height: 24px; }
+button.card { border: 1px solid transparent; text-align: left; font: inherit; color: inherit; cursor: pointer; transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s; }
+button.card:hover { box-shadow: var(--shadow-lift); border-color: var(--line); transform: translateY(-2px); }
+button.card .go { margin-top: auto; font-size: 13px; font-weight: 700; color: var(--teal-dark); }
+.mist { background: var(--mist); }
+
+/* Steps */
+.steps { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); counter-reset: step; list-style: none; padding: 0; margin: 0; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.steps li { display: flex; gap: 16px; align-items: flex-start; }
+.steps .n { width: 40px; height: 40px; flex: none; border-radius: 999px; border: 2px solid var(--teal); color: var(--teal-dark); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps h3 { font-size: 19px; margin-bottom: 4px; }
+.steps p { font-size: 14px; color: var(--muted); }
+
+/* Closing */
+.closing { text-align: center; }
+.closing h2 { margin-bottom: 12px; }
+.closing p { color: var(--muted); }
+.closing .actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+footer { border-top: 1px solid #E9ECEF; background: var(--white); }
+footer .wrap { padding-block: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 12px; color: var(--muted); }
+footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="portea-logo.svg" alt="Portea, heal at home" width="181" height="46"></a>
+    <a class="header-call" href="tel:+918068065286"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="tag">Call us</span><strong>080 6806 5286</strong></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker">Recommended to you</div>
+        <h1>You have received the gift of care</h1>
+        <p class="lede">Someone who trusts Portea with their own family thought of you. Tell us what you need and our team will call you back.</p>
+        <div class="services-line" aria-label="Services">
+          <span class="chip">Nursing</span><span class="chip">Trained attendants</span><span class="chip">Physiotherapy</span><span class="chip">Medical equipment</span>
+        </div>
+        <div class="quick">
+          <a class="btn btn-primary" href="#request">Get a call back</a>
+          <a class="btn btn-ghost" href="tel:+918068065286"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call us</a>
+        </div>
+
+        <div class="quotes" aria-label="What families say">
+          <figure class="quote" style="margin:0">
+            <div class="stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“Portea, Meena, Yogesh and the team stepped in to provide invaluable day and night care.”</blockquote>
+            <figcaption class="who"><span class="avatar" aria-hidden="true">S</span>Sucheta Govil, Delhi · Elder care</figcaption>
+          </figure>
+          <figure class="quote" style="margin:0">
+            <div class="stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“He treats my father not just as a patient, but with patience, respect and love, like his own family member. Because of his care, we feel completely safe and confident managing my father’s recovery at home.”</blockquote>
+            <figcaption class="who"><span class="avatar" aria-hidden="true">D</span>Family of Mr. Dev Raj · Tracheostomy nursing care</figcaption>
+          </figure>
+          <figure class="quote" style="margin:0">
+            <div class="stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“Saba is doing a great job and I have never felt the need to call anybody else for any services.”</blockquote>
+            <figcaption class="who"><span class="avatar" aria-hidden="true">Z</span>Zaka Nasir Shaikh, Kolkata · Elder care</figcaption>
+          </figure>
+          <figure class="quote" style="margin:0">
+            <div class="stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“Her services and motivation are excellent. My mother is improving day by day.”</blockquote>
+            <figcaption class="who"><span class="avatar" aria-hidden="true">K</span>Krishnamma · Physiotherapy</figcaption>
+          </figure>
+        </div>
+
+        <div class="proof">
+          <div><b>2M+</b><span>patients served</span></div>
+          <div><b>10,000+</b><span>clinicians</span></div>
+          <div><b>2013</b><span>caring since</span></div>
+        </div>
+      </div>
+
+      <aside class="form-card" id="request" aria-labelledby="form-title">
+        <div id="form-view">
+          <h2 id="form-title">Tell us what you need</h2>
+          <p class="sub">Four details, then our care team takes it from there.</p>
+          <form id="lead-form" novalidate>
+            <!-- Referral code = referrer's Portea Patient ID, read from the link refer.portea.com/<referralcode> by the script below and sent with the lead. Never shown to the visitor. -->
+            <input type="hidden" id="ref" name="ref" value="">
+            <div class="field" id="f-name">
+              <label for="name">Name</label>
+              <input id="name" name="name" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone">Mobile number</label>
+              <div class="phone-wrap"><span aria-hidden="true">+91</span><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10 digit mobile" required></div>
+            </div>
+            <div class="row-2">
+              <div class="field" id="f-city">
+                <label for="city">City</label>
+                <input id="city" name="city" autocomplete="address-level2" placeholder="Bengaluru" required>
+              </div>
+              <div class="field">
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                  <option>Nursing</option>
+                  <option>Trained attendant</option>
+                  <option>Physiotherapy</option>
+                  <option>Medical equipment</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Request a call back</button>
+            <p class="consent">By requesting a call you agree to be contacted by Portea by phone or WhatsApp about your request.</p>
+          </form>
+          <div class="or">
+            <p>Or call our referral team now</p>
+            <a class="btn btn-ghost" href="tel:+918068065286"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 080 6806 5286</a>
+            <p class="number">Tell them who referred you.</p>
+          </div>
+        </div>
+        <div id="success-view" class="success" hidden>
+          <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+          <h3 id="success-title">Thank you</h3>
+          <p id="success-text">Our care team will call you back.</p>
+          <button class="btn btn-ghost" type="button" id="again">Change details</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" aria-label="Portea in numbers">
+    <div class="wrap">
+      <div><b>2M+</b><span>patients served at home</span></div>
+      <div><b>10,000+</b><span>doctors, nurses, physios and attendants</span></div>
+      <div><b>Since 2013</b><span>India's home healthcare pioneers</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="kicker">What we bring home</div>
+      <h2>Care your family can count on</h2>
+      <div class="grid-4">
+        <button class="card" type="button" data-service="Nursing">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg></span>
+          <h3>Nursing</h3>
+          <p>Wound care, injections, vitals, catheter care and infusions.</p>
+          <span class="go">Request nursing</span>
+        </button>
+        <button class="card" type="button" data-service="Trained attendant">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg></span>
+          <h3>Trained attendants</h3>
+          <p>Day to day help for elders and patients, 12 or 24 hour shifts.</p>
+          <span class="go">Request an attendant</span>
+        </button>
+        <button class="card" type="button" data-service="Physiotherapy">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M8 21l3-6 3 2v4M11 15l1-5 4 2 3-1M12 10l-4 1-2 3"/></svg></span>
+          <h3>Physiotherapy</h3>
+          <p>Rehab, mobility, chronic pain and fall prevention.</p>
+          <span class="go">Request physio</span>
+        </button>
+        <button class="card" type="button" data-service="Medical equipment">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M5 18V9h9a4 4 0 0 1 4 4v5M5 13h13"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></span>
+          <h3>Medical equipment</h3>
+          <p>Hospital beds, wheelchairs, oxygen and monitors, delivered.</p>
+          <span class="go">Request equipment</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mist">
+    <div class="wrap">
+      <div class="kicker">Why families recommend Portea</div>
+      <h2>The reasons people pass our name on</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+          <h3>Verified, trained caregivers</h3>
+          <p>Every nurse and attendant is background checked and trained by Portea before they come to your home.</p>
+        </div>
+        <div class="card">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+          <h3>One person to call</h3>
+          <p>A care coordinator who knows your family and answers your WhatsApp group.</p>
+        </div>
+        <div class="card">
+          <span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="#00979E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg></span>
+          <h3>A replacement if it isn't right</h3>
+          <p>Not the right fit? We arrange a new caregiver and check in once they have settled.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="kicker">What happens next</div>
+      <h2>From your request to care at home</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><div><h3>We call you back</h3><p>Someone from our care team calls the number you share.</p></div></li>
+        <li><span class="n">2</span><div><h3>We understand the need</h3><p>We ask about the patient and match the right caregiver or clinician.</p></div></li>
+        <li><span class="n">3</span><div><h3>Care begins at home</h3><p>Your coordinator stays in touch through the course of care.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section mist closing">
+    <div class="wrap">
+      <h2>Ready to bring care home?</h2>
+      <p>Request a call back, or call our referral team on <strong style="color: var(--ink)">080 6806 5286</strong>.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#request">Request a call back</a>
+        <a class="btn btn-ghost" href="tel:+918068065286"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 080 6806 5286</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Healthvista India Private Limited. Portea™ is a brand of Healthvista India Private Limited.</span>
+    <span><a href="https://www.portea.com/privacy-policy">Privacy Policy</a> · <a href="https://www.portea.com/terms-and-conditions">Terms and Conditions</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('lead-form');
+  var formView = document.getElementById('form-view');
+  var successView = document.getElementById('success-view');
+  var serviceSelect = document.getElementById('service');
+
+  function setError(fieldId, msg) {
+    var f = document.getElementById(fieldId);
+    var old = f.querySelector('.err');
+    if (old) old.remove();
+    f.classList.toggle('invalid', !!msg);
+    if (msg) {
+      var e = document.createElement('span');
+      e.className = 'err';
+      e.textContent = msg;
+      f.appendChild(e);
+    }
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.replace(/\D/g, '');
+    var city = form.city.value.trim();
+    setError('f-name', name ? '' : 'Please enter your name.');
+    setError('f-phone', /^[6-9]\d{9}$/.test(phone) ? '' : 'Enter a 10 digit Indian mobile number.');
+    setError('f-city', city ? '' : 'Please enter your city.');
+    if (!name || !/^[6-9]\d{9}$/.test(phone) || !city) {
+      var firstBad = form.querySelector('.invalid input');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    /* Production: POST { name, phone, city, service, ref } to the lead API here. */
+    document.getElementById('success-title').textContent = 'Thank you, ' + name.split(' ')[0];
+    document.getElementById('success-text').textContent = 'Our care team will call you on +91 ' + phone + ' about ' + serviceSelect.value.toLowerCase() + ' in ' + city + '.';
+    formView.hidden = true;
+    successView.hidden = false;
+  });
+
+  document.getElementById('again').addEventListener('click', function () {
+    successView.hidden = true;
+    formView.hidden = false;
+    form.name.focus();
+  });
+
+  document.querySelectorAll('button.card[data-service]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      serviceSelect.value = btn.getAttribute('data-service');
+      successView.hidden = true;
+      formView.hidden = false;
+      document.getElementById('request').scrollIntoView({ block: 'start' });
+      setTimeout(function () { form.name.focus({ preventScroll: true }); }, 300);
+    });
+  });
+
+  /* refer.portea.com/<referralcode>: the last path segment is the referrer's Patient ID. */
+  var seg = (location.pathname.split('/').filter(Boolean).pop() || '').replace(/\.html?$/i, '');
+  var code = /^[A-Za-z0-9_-]{3,32}$/.test(seg) && !/^portea|index$/i.test(seg) ? seg : (new URLSearchParams(location.search).get('ref') || '');
+  document.getElementById('ref').value = code;
+})();
+</script>
+
+</body>
+</html>
