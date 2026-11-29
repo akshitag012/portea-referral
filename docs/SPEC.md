@@ -28,8 +28,9 @@ The referrer earns a ₹300 Amazon gift voucher after the referee's first comple
 
 | URL | Behaviour |
 |---|---|
-| `https://refer.portea.com/<referralcode>` | Main entry. `<referralcode>` is the referrer's **Portea Patient ID**. Render the page with the code captured for attribution. |
+| `https://refer.portea.com/patient/<referralcode>` | Main entry. `<referralcode>` is the referrer's **Portea Patient ID**. Render the page with the code captured for attribution. |
 | `https://refer.portea.com/?ref=<referralcode>` | Fallback form of the same link. Treat identically. |
+| `https://refer.portea.com/<referralcode>` | Old style link. Permanent redirect (308) to `/patient/<referralcode>`, keeping the query string. `/patient` with no code redirects to `/`. |
 | `https://refer.portea.com/` | No code. Render the same page; leads are saved with `ref = null` and source `referral_page_no_code`. |
 | Any unknown path with extra segments, e.g. `/abc/def` | 404 page in Portea style with a link to `portea.com`. |
 
@@ -107,7 +108,7 @@ The dev team owns the backend and CRM wiring. Contract the front end expects:
   "service": "nursing",
   "ref": "PT1234567",
   "utm": { "source": "whatsapp", "medium": "referral", "campaign": "patient_referral_nov26", "content": null },
-  "page_url": "https://refer.portea.com/PT1234567",
+  "page_url": "https://refer.portea.com/patient/PT1234567",
   "website": ""
 }
 ```
@@ -251,8 +252,8 @@ Values live in the `:root` block of `app/globals.css`.
 
 ## 11. Acceptance criteria
 
-1. Visiting `/PT1234567` and submitting the form creates a lead with `ref = "PT1234567"`, correct source, UTMs and E.164 phone.
-2. Visiting `/` after an earlier visit to `/PT1234567` (same browser, within 30 days) still attributes the lead to `PT1234567`.
+1. Visiting `/patient/PT1234567` and submitting the form creates a lead with `ref = "PT1234567"`, correct source, UTMs and E.164 phone.
+2. Visiting `/` after an earlier visit to `/patient/PT1234567` (same browser, within 30 days) still attributes the lead to `PT1234567`.
 3. A malformed code renders the page normally and saves the lead with `ref_status = "none"`.
 4. Every call button opens the dialler with +91 80680 65286 on Android and iOS.
 5. Invalid submissions show the exact error strings from section 4 and do not hit the API.

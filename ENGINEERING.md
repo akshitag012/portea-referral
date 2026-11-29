@@ -12,7 +12,7 @@ Full product spec: `docs/SPEC.md`. Approved design: `docs/reference/index.html` 
 
 ## 1. What the page does
 
-A referred person opens `refer.portea.com/<PatientID>` (shared by an existing patient) and either:
+A referred person opens `refer.portea.com/patient/<PatientID>` (shared by an existing patient) and either:
 
 1. **Requests a call back** with name, mobile, city and service, or
 2. **Calls the referral line 080 6806 5286.**
@@ -24,7 +24,7 @@ The referrer's Patient ID travels with the lead so ops can issue a **₹300 Amaz
 | Area | Status | Where |
 |---|---|---|
 | Page UI, all 11 sections, mobile and desktop | Done, pixel match with reference at 390px and 1280px | `components/ReferralPage.tsx`, `app/globals.css` |
-| Routes `/`, `/<code>`, `/?ref=<code>`, 404 for deeper paths | Done | `app/page.tsx`, `app/[code]/page.tsx`, `app/not-found.tsx` |
+| Routes `/`, `/patient/<code>`, `/?ref=<code>`, old `/<code>` redirects to `/patient/<code>`, 404 for deeper paths | Done | `app/page.tsx`, `app/patient/[code]/page.tsx`, `middleware.ts`, `app/not-found.tsx` |
 | First touch attribution: 30 day `portea_ref` cookie, UTM cookie | Done | `middleware.ts`, `lib/referral.ts`, `lib/resolveRef.ts` |
 | Lead form: validation, errors, loading, success, failure banner, honeypot | Done | `components/LeadForm.tsx`, `lib/validation.ts` (shared client and server) |
 | `POST /api/referral-lead`: validation, honeypot, rate limits, E.164 phone, source tagging, cookie wins over body for `ref` | Done, **CRM write is a stub** | `app/api/referral-lead/route.ts` |
@@ -40,7 +40,7 @@ The referrer's Patient ID travels with the lead so ops can issue a **₹300 Amaz
 ```bash
 npm install
 cp .env.example .env.local      # set NEXT_PUBLIC_GA_ID when you have it
-npm run dev                     # http://localhost:3000/PT1234567
+npm run dev                     # http://localhost:3000/patient/PT1234567
 npm run build && npm start      # production build
 npx playwright install chromium && npm test
 ```
@@ -91,7 +91,7 @@ File: `lib/rateLimit.ts`. In memory today (5 per IP per 10 min, 3 per phone per 
 ### 7. Referral links for every patient
 Product will send these links in the WhatsApp campaign, the day 60 NPS message and the survey thank you page.
 
-* Link format: `https://refer.portea.com/<PatientID>?utm_source=<source>&utm_medium=referral&utm_campaign=<campaign>`
+* Link format: `https://refer.portea.com/patient/<PatientID>?utm_source=<source>&utm_medium=referral&utm_campaign=<campaign>`
 * Expose the patient's link as a field the messaging tools can template (Verloop for WhatsApp, the NPS system).
 
 | Channel | utm_source | utm_campaign |

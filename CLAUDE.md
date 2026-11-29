@@ -4,7 +4,7 @@ You are picking up the Portea referral landing page (`refer.portea.com`). The pa
 
 ## 1. Context in one paragraph
 
-Portea Medical (Indian home healthcare) is launching a patient referral program. An existing patient shares their personal link `refer.portea.com/<PatientID>`. The person they refer lands on this page and either **requests a call back** (form) or **calls 080 6806 5286**. When that person completes their first visit, the referrer gets a **₹300 Amazon gift voucher**. The page never shows the referral code or the reward to the visitor.
+Portea Medical (Indian home healthcare) is launching a patient referral program. An existing patient shares their personal link `refer.portea.com/patient/<PatientID>`. The person they refer lands on this page and either **requests a call back** (form) or **calls 080 6806 5286**. When that person completes their first visit, the referrer gets a **₹300 Amazon gift voucher**. The page never shows the referral code or the reward to the visitor.
 
 ## 2. Current state
 
@@ -38,7 +38,7 @@ Key files:
    * If the Vercel CLI is installed and logged in (`npx vercel whoami` succeeds), run `npx vercel --yes` from the repo root, then `npx vercel --prod --yes`. Report the URL.
    * Otherwise tell the user to import the repo at vercel.com (Add New → Project → portea-referral → Deploy, no settings changes).
    * Optional env vars: `NEXT_PUBLIC_SITE_URL` (set to the Vercel URL for the preview so Open Graph image links resolve), `NEXT_PUBLIC_GA_ID` (leave empty for now).
-4. Give the user two links to share: `<vercel-url>/PT1234567` (a referral link) and the repo URL. Remind them the form does not save leads yet, so it is a preview only.
+4. Give the user two links to share: `<vercel-url>/patient/PT1234567` (a referral link) and the repo URL. Remind them the form does not save leads yet, so it is a preview only.
 
 ## 4. Task 2 onwards: engineering backlog
 
