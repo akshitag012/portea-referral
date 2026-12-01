@@ -167,3 +167,13 @@ test("11. analytics events fire with properties", async ({ page }) => {
   expect(view.props.utm_source).toBe("flyer");
   expect(events.find((e) => e.name === "referral_call_click")!.props.placement).toBe("header");
 });
+
+test("12. hero and closing photos load with alt text", async ({ page }) => {
+  await page.goto("/patient/PT1234567");
+  for (const sel of [".hero-photo", ".closing-photo"]) {
+    const img = page.locator(sel);
+    await img.scrollIntoViewIfNeeded();
+    await expect(img).toHaveAttribute("alt", /Portea/);
+    await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+  }
+});

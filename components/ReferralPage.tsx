@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { PHONE_DISPLAY, copy } from "../content/referral";
 import { AnalyticsInit } from "./AnalyticsInit";
@@ -62,6 +63,8 @@ export function ReferralPage({ refCode }: { refCode: string | null }) {
                   {copy.hero.quickCall}
                 </CallLink>
               </div>
+
+              <Image className="hero-photo" src={copy.images.hero.src} width={copy.images.hero.width} height={copy.images.hero.height} alt={copy.images.hero.alt} sizes="(min-width: 960px) 620px, 100vw" priority />
 
               <div className="quotes" aria-label="What families say" tabIndex={0}>
                 {copy.testimonials.map((t) => (
@@ -144,7 +147,9 @@ export function ReferralPage({ refCode }: { refCode: string | null }) {
         </section>
 
         <section className="section mist closing">
-          <div className="wrap">
+          <div className="wrap closing-grid">
+            <Image className="closing-photo" src={copy.images.closing.src} width={copy.images.closing.width} height={copy.images.closing.height} alt={copy.images.closing.alt} sizes="(min-width: 860px) 420px, 100vw" />
+            <div>
             <h2>{copy.closing.title}</h2>
             <p>
               {copy.closing.body} <strong style={{ color: "var(--ink)" }}>{PHONE_DISPLAY}</strong>.
@@ -155,6 +160,7 @@ export function ReferralPage({ refCode }: { refCode: string | null }) {
                 <PhoneIcon />
                 {copy.form.callButton}
               </CallLink>
+            </div>
             </div>
           </div>
         </section>

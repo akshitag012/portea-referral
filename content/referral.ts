@@ -119,6 +119,10 @@ export const copy = {
       { title: "Care begins at home", body: "Your coordinator stays in touch through the course of care." },
     ],
   },
+  images: {
+    hero: { src: "/images/nurse-with-family.webp", width: 1200, height: 800, alt: "A Portea nurse sitting with an elderly woman and her daughter at home, all smiling" },
+    closing: { src: "/images/physio-at-home.png", width: 600, height: 512, alt: "A Portea physiotherapist guiding a woman through a resistance band stretch at home" },
+  },
   closing: {
     title: "Ready to bring care home?",
     body: "Request a call back, or call our referral team on",

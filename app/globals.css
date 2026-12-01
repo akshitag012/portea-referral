@@ -159,3 +159,14 @@ footer a { color: var(--muted); }
 .notfound { min-height: 70vh; display: grid; place-content: center; text-align: center; gap: 16px; padding: 40px 20px; }
 .notfound h1 { font-size: clamp(28px, 4vw, 40px); }
 .notfound p { color: var(--muted); }
+
+/* Photos */
+.hero-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 70% center; margin-top: 22px; border-radius: var(--radius); box-shadow: var(--shadow); }
+@media (min-width: 960px) { .hero-photo { margin-top: 28px; aspect-ratio: 16 / 9; } }
+.closing-grid { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.closing-photo { display: block; width: 100%; max-width: 460px; height: auto; margin-inline: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+@media (min-width: 860px) {
+  .closing-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; }
+  .closing-grid > div { text-align: left; }
+  .closing-grid .actions { justify-content: flex-start; }
+}

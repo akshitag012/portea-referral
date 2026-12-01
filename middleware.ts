@@ -34,5 +34,5 @@ export function middleware(req: NextRequest) {
 
 export const config = {
   // Run on page routes only, not on API, Next internals or static files.
-  matcher: ["/((?!api|_next|favicon.ico|portea-logo.svg|og-image.png|robots.txt).*)"],
+  matcher: ["/((?!api|_next|favicon.ico|portea-logo.svg|og-image.png|robots.txt|images/).*)"],
 };
